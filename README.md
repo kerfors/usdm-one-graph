@@ -1,5 +1,9 @@
 # usdm-one-graph
 
+**Moved.** This project now lives in [kerfors/workbench](https://github.com/kerfors/workbench/tree/main/usdm-one-graph),
+published at https://kerfors.github.io/workbench/usdm-one-graph/. The pages here redirect there.
+This repo is kept for its history.
+
 CDISC's pilot study definition (USDM v4, `CDISC_Pilot_Study.json` from
 [cdisc-org/DDF-RA](https://github.com/cdisc-org/DDF-RA) v4.0.0) read through the
 [usdm-rdf](https://github.com/kerfors/usdm-rdf) JSON-LD context and drawn as one
